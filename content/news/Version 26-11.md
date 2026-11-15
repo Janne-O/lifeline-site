@@ -1,10 +1,11 @@
 ---
-# Copy this file into content/news/ and give it a unique filename.
-# Change to true when the update is ready to appear on the News page.
-published: false
-date: 2026-10-01
-title: A short, specific update title.
+published: true
+date: 2026-11-15
+title: Huomen 26.11
 ---
-Write the update here. Keep release details factual and include a version number when relevant.
+Huomen has been stuck "In Review" for over a month now. I have decided to push new version of the app for review. Version 26.11 has these changes:
 
-Add more paragraphs or a simple list if needed.
+- Reworked UI on the Mac, to take better advantage of Mac-specific functionality
+- UI-fixes for iPhone Duo
+- Widgets can follow the selected theme in Huomen, or use the standard Widget-theme
+- New feature: Trackers. User can define custom data they want to track. Trackers support counters, Yes/No-selection, multi-select and arbitrary numbers. Supports Widgets and Shortcuts. Free version of Huomen support three simultaneous trackers, Huomen+ supports unlimited number of trackers.
