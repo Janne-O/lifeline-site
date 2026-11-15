@@ -15,3 +15,5 @@ showImage: false
 published: true
 ---
 You can export your journal-entries as standard Markdown-files, to be used as you wish in any application that supports Markdown. You can also export your entire journal as an offline website to be viewed with a web-browser.
+
+Complete exports also include your tracker setup and recording history, with daily values in CSV for spreadsheets and other tools. The offline archive shows daily tracker values alongside your journal.

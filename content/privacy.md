@@ -2,7 +2,7 @@
 kicker: Privacy by design
 title: Your life stays yours.
 intro: Huomen is designed as a personal journal, not a platform for collecting or monetizing your private life. Here is the plain-language overview.
-updated: August 10, 2026
+updated: November 15, 2026
 metaTitle: Privacy
 metaDescription: How Huomen keeps your journal private and puts you in control.
 noteTitle: Questions?
@@ -12,13 +12,19 @@ noteHref: /support
 ---
 ## Your journal
 
-Entries, reflections, photos, voice notes, tags, saved places, quick options, and recorded routes are stored on your device. When iCloud Sync is available, Huomen synchronizes them through your private iCloud database so they can appear on your other Apple devices.
+Entries, reflections, photos, voice notes, tags, saved places, quick options, recorded routes, and custom tracker definitions and values are stored on your device. When iCloud Sync is available, Huomen synchronizes them through your private iCloud database so they can appear on your other Apple devices.
 
 ## Optional context
 
 Huomen only requests location, Calendar, Reminders, Health, Weather, Motion, microphone, speech recognition, camera, and Photos access when a feature needs it. You can decline or disable these permissions in system settings. Calendar, Reminders, and Health context is read directly from Apple frameworks and is not copied into your journal.
 
 If you check off a reminder in Huomen, its completion status is updated in Apple Reminders.
+
+## Custom trackers
+
+Custom trackers hold values you choose to record in Huomen, such as counts, numbers, yes/no answers, and choices. They do not write to Apple Health. You can display a selected tracker in a widget or use Shortcuts to record and read its values for your own automations. Complete exports include your tracker setup and recording history.
+
+Archiving a tracker keeps its history and removes it from active tracking. If Huomen+ expires, existing tracker history remains readable and exportable.
 
 ## Photos and audio
 

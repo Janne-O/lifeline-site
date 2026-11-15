@@ -65,7 +65,7 @@ test("shows shared navigation and footer on every page, including News", async (
   }
 
   assert.match(pages[2], /<title>News — Huomen<\/title>/);
-  assert.match(pages[2], /Nothing to announce yet\./);
+  assert.match(pages[2], /class="news-page"/);
 });
 
 test("links to the editable Huomen+ page and lists the paid features", async () => {
